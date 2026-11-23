@@ -15,7 +15,7 @@ This project explores supply chain data to evaluate operational performance, shi
 **DataCo Smart Supply Chain Dataset**
 
 - Source: [Mendeley Data – DataCo Smart Supply Chain Dataset](https://data.mendeley.com/datasets/8gx2fvg2k6/5)
-- Records: Approximately 180,519
+- Records: 180,519
 - Features: 53 columns
 
 The dataset contains information related to orders, customers, products, sales, shipping, and supply chain operations.
